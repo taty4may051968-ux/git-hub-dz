@@ -1,1 +1,4 @@
 git clone https://github.com/taty4may051968-ux/git-hub-dz.git
+git add commands.txt
+git commit -m "Add commands"
+git push
